@@ -97,7 +97,15 @@ const WEBS = [
         nombre: "Chat",
         icono: "💬",
         url: "https://organizations.minnit.chat/974698439336412/Main"
-    }
+    },
+
+   
+   {
+        nombre: "GeForce Now",
+        icono: "🕹️",
+        url: "https://play.geforcenow.com/mall/#/loginwall"
+    },
+
 
 
 
