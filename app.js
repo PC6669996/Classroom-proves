@@ -104,7 +104,7 @@ const WEBS = [
         nombre: "GeForce Now",
         icono: "🕹️",
         url: "https://play.geforcenow.com/mall/#/loginwall"
-    },
+    }
 
 
 
